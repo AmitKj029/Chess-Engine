@@ -1,0 +1,13 @@
+Probabilistic Thinking
+
+This repository contains a collection of Python projects demonstrating probabilistic and stochastic approaches to problem solving in artificial intelligence and machine learning.
+
+It includes:
+
+A Markov Chain–based text generation model trained on Shakespeare’s complete works to produce probabilistic language output.
+A Bayesian Ridge Regression model for uncertainty-aware parameter estimation with learned regularization.
+A Sudoku solver using simulated annealing that solves constraint satisfaction problems through stochastic optimization.
+The projects emphasize practical implementations of probabilistic algorithms and illustrate how randomness and uncertainty can be leveraged where deterministic methods are inefficient or impractical.
+Technologies used include Python, NumPy, scikit-learn, and statistical modeling.
+
+This repository is intended for learning, experimentation, and demonstration of probabilistic thinking in AI and data science.
